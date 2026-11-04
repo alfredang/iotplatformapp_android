@@ -1,5 +1,8 @@
 *.iml
 .gradle
+
+# Secrets (PyPI token etc.)
+.env
 /local.properties
 /.idea
 .DS_Store
@@ -32,3 +35,9 @@ review.png
 setup.png
 setup2.png
 submitted.png
+
+# Secrets, local config, build output, archives and source material — never pushed
+.env.*
+.kotlin/
+*.zip
+**/reference/
