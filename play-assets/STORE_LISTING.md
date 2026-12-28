@@ -2,7 +2,7 @@
 
 ## App details
 - **App name:** IoTFlow
-- **Package / Application ID:** `com.tertiaryinfotech.iotflow`
+- **Package / Application ID:** `com.tertiaryinfotech.iotflowapp`
 - **Version:** 1.0 (versionCode 1)
 - **Default language:** English (United States) – en-US
 - **App or game:** App
@@ -42,8 +42,7 @@ The app includes a built-in "Explore demo" button on the sign-in screen that
 opens the entire app populated with sample data — no credentials required. Use
 it for App Review. A live account can also be created via Sign up, or use the
 public demo backend account:
-- Email: admin@demo.io
-- Password: password123
+- The sign-in details are kept in Play Console (App content > App access), not in this file.
 
 ## Data safety (Play Console answers)
 - Collects: Email address, name, password (for account sign-in to the IoTFlow

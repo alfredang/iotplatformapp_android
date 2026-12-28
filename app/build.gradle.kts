@@ -12,7 +12,7 @@ android {
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.tertiaryinfotech.iotflow"
+        applicationId = "com.tertiaryinfotech.iotflowapp"
         minSdk = 24
         targetSdk = 36
         versionCode = 2
